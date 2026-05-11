@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #1a1a2e;
+    color: white;
+}
+button {
+    background: #0f3460;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.log-entry {
+    background: #16213e;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: monospace;
+}
+.info { border-left: 3px solid #00ff00; }
+.error { border-left: 3px solid #ff0000; }
+.chat { border-left: 3px solid #ffaa00; }
